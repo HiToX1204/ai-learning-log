@@ -7,7 +7,7 @@
 
 | 项 | 状态 |
 |---|---|
-| 当前阶段 | **12-04：W9 开课（tokenizer → embedding → attention → 数据流）→ 明天 multi-head/scaled 一句话 + 白纸画数据流验收 + 数学锚 softmax/交叉熵** |
+| 当前阶段 | **12-07：补"深度"理解缺口（专题第 6 节 + 一层/双层对比 + batch/step/epoch 辨析）→ 回到 W9 主线（白纸画数据流验收 + multi-head/softmax/交叉熵）** |
 | 起点 | 2026-11-06 |
 | 阶段 A 完成 | 2026-11-16 |
 | 阶段 B（micrograd）完成 | 2026-11-18 |
