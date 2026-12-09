@@ -1,0 +1,63 @@
+{
+  "version": "1.0",
+  "truncation": null,
+  "padding": null,
+  "added_tokens": [],
+  "normalizer": null,
+  "pre_tokenizer": {
+    "type": "Whitespace"
+  },
+  "post_processor": null,
+  "decoder": null,
+  "model": {
+    "type": "BPE",
+    "dropout": null,
+    "unk_token": null,
+    "continuing_subword_prefix": null,
+    "end_of_word_suffix": null,
+    "fuse_unk": false,
+    "byte_fallback": false,
+    "ignore_merges": false,
+    "vocab": {
+      "e": 0,
+      "l": 1,
+      "o": 2,
+      "r": 3,
+      "s": 4,
+      "t": 5,
+      "w": 6,
+      "lo": 7,
+      "low": 8,
+      "lowe": 9,
+      "st": 10,
+      "lower": 11,
+      "lowest": 12
+    },
+    "merges": [
+      [
+        "l",
+        "o"
+      ],
+      [
+        "lo",
+        "w"
+      ],
+      [
+        "low",
+        "e"
+      ],
+      [
+        "s",
+        "t"
+      ],
+      [
+        "lowe",
+        "r"
+      ],
+      [
+        "lowe",
+        "st"
+      ]
+    ]
+  }
+}
