@@ -21,3 +21,8 @@ tok2 = Tokenizer.from_file("08-llm/v2.json")
 s = "unhappy learning"
 print("字符数:", len(s), " token数:", len(tok2.encode(s).ids))
 print("能还原吗:", tok2.decode(tok2.encode(s).ids) == s)
+v = tok2.get_vocab()
+long_parts = sorted([p for p in v if len(p) > 1])
+print("零件总数:", len(v))
+print("多字符零件数:", len(long_parts))
+print("多字符零件:", long_parts)
