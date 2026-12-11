@@ -14,3 +14,10 @@ for s in ["unhappy learning", "lowers", "深度学习"]:
     e = tok.encode(s)
     print("%-18s tokens=%s" % (s, e.tokens[:8]))
     print("%-18s decode=%r" % ("", tok.decode(e.ids)))
+
+tok.save("08-llm/v2.json")
+tok2 = Tokenizer.from_file("08-llm/v2.json")
+
+s = "unhappy learning"
+print("字符数:", len(s), " token数:", len(tok2.encode(s).ids))
+print("能还原吗:", tok2.decode(tok2.encode(s).ids) == s)
