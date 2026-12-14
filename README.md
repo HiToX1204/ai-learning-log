@@ -37,6 +37,7 @@
 | [`topics/training-loop.md`](topics/training-loop.md) | 一个训练循环从正向到收敛的完整链条 |
 | [`topics/宽度与特征.md`](topics/宽度与特征.md) | 宽度买到什么：16 条直线、81 个区域、掩码与分区 |
 | [`topics/对于神经网络的进一步理解.md`](topics/对于神经网络的进一步理解.md) | 深度买到什么：区域数 81→340→924、零集弯曲度、数据覆盖与外推 |
+| [`topics/LLM数据流.md`](topics/LLM数据流.md) | 从一句话到一个 loss：七步数据流、术语对照、五个踩过的误解（$n$ vs $V$、head 的形状、$V$ 才是被搬运的） |
 
 ## 怎么读这个仓库
 
